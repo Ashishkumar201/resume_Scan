@@ -1,7 +1,7 @@
 app_code = """
 import streamlit as st
 import pandas as pd
-import fitz  # PyMuPDF
+import fitz  # PyMuPDf 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
